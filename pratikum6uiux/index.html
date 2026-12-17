@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktikum 6 - Basic JavaScript</title>
+</head>
+<body>
+  <h1>Praktikum 6: Basic JavaScript</h1>
+  <p>Buka Console pada browser (tekan F12) untuk melihat hasil.</p>
+
+  <script>
+    // 2. Output, Variabel, dan Tipe Data
+    let nama = "Muhammad Ayyas Attauhida";
+    let umur = 21;
+    let nilai = 95;
+    let status = true;
+    const prodi = "Teknik Informatika";
+
+    console.log("Nama:", nama);
+    console.log("Umur:", umur);
+    console.log("Nilai:", nilai);
+    console.log("Status:", status);
+    console.log("Tipe nilai:", typeof nilai);
+    console.log("Program studi:", prodi);
+
+
+    // 3. Operator dan Perhitungan Sederhana
+    const tugas = 80;
+    const uts = 75;
+    const uas = 50; // Latihan: ubah UAS menjadi 50
+    const nilaiAkhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+
+    console.log("Nilai akhir:", nilaiAkhir);
+    console.log("Lulus:", nilaiAkhir >= 60);
+
+    // Contoh operator lain
+    console.log("Penjumlahan:", tugas + uts);
+    console.log("Pengurangan:", uts - tugas);
+    console.log("Perkalian:", tugas * 2);
+    console.log("Pembagian:", tugas / 2);
+    console.log("Sisa bagi:", tugas % 7);
+
+
+    // 4. Percabangan if, else if, else
+    const nilaiUjian = 78;
+    let kategori;
+
+    if (nilaiUjian >= 85) {
+      kategori = "A";
+    } else if (nilaiUjian >= 70) {
+      kategori = "B";
+    } else if (nilaiUjian >= 60) {
+      kategori = "C";
+    } else {
+      kategori = "D";
+    }
+
+    console.log("Nilai:", nilaiUjian);
+    console.log("Kategori:", kategori);
+
+
+    // 5. Perulangan dan Fungsi Dasar
+    function hitungDiskon(harga, persen) {
+      return harga - (harga * persen / 100);
+    }
+
+    for (let i = 1; i <= 3; i++) {
+      const harga = i * 10000;
+      const bayar = hitungDiskon(harga, 10);
+      console.log("Harga:", harga, "Bayar:", bayar);
+    }
+
+
+    // D. Praktikum Mandiri: Pengolah Nilai Mahasiswa
+    const namaMahasiswa = "Muhammad Ayyas Attauhida";
+    const nilaiTugas = 80;
+    const nilaiUts = 70;
+    const nilaiUas = 90;
+
+    const nilaiAkhirMahasiswa =
+      nilaiTugas * 0.30 +
+      nilaiUts * 0.30 +
+      nilaiUas * 0.40;
+
+    let statusKelulusan;
+
+    if (nilaiAkhirMahasiswa >= 60) {
+      statusKelulusan = "LULUS";
+    } else {
+      statusKelulusan = "TIDAK LULUS";
+    }
+
+    console.log("Nama mahasiswa:", namaMahasiswa);
+    console.log("Nilai akhir:", nilaiAkhirMahasiswa);
+    console.log("Status kelulusan:", statusKelulusan);
+  </script>
+</body>
+</html>
